@@ -1,0 +1,32 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Build output and package caches
+frontend/dist/
+frontend/node_modules/
+backend/build/
+backend/build-diagnostic/
+backend/build-livefix/
+backend/build-livefix2/
+backend/build-livefix3/
+backend/build-livefix4/
+backend/build-livefix5/
+backend/build-live-probe/
+backend/build-gemini-schema-fix/
+
+# Runtime data and uploads
+database/*.sqlite
+database/*.sqlite3
+database/*.db
+storage/uploads/*
+storage/temporary/*
+!storage/uploads/.gitkeep
+!storage/temporary/.gitkeep
+
+# Logs
+*.log

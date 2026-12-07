@@ -1,0 +1,18 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ef_grad_bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D28D9" />
+      <stop offset="100%" stop-color="#2546D3" />
+    </linearGradient>
+    <linearGradient id="ef_grad_accent" x1="10" y1="8" x2="30" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F3FF" />
+      <stop offset="100%" stop-color="#C4B5FD" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="10" fill="url(#ef_grad_bg)" />
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="9.25" stroke="#C4B5FD" stroke-opacity="0.28" stroke-width="1.5" />
+  <path d="M12 11.5C12 10.6716 12.6716 10 13.5 10H22.5L28 15.5V28.5C28 29.3284 27.3284 30 26.5 30H13.5C12.6716 30 12 29.3284 12 28.5V11.5Z" stroke="url(#ef_grad_accent)" stroke-width="2" stroke-linejoin="round" />
+  <path d="M22 10V16H28" stroke="#C4B5FD" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16 20H24" stroke="#F5F3FF" stroke-width="2" stroke-linecap="round" />
+  <path d="M16 24.5H21.5" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" />
+</svg>

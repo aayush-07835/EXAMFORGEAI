@@ -1,0 +1,173 @@
+/* Lightweight, compositor-only loopable animations for ExamForge AI */
+
+@keyframes ef-orb-drift-1 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(40px, -28px, 0) scale(1.06);
+  }
+}
+
+@keyframes ef-orb-drift-2 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-36px, 32px, 0) scale(1.08);
+  }
+}
+
+@keyframes ef-orb-drift-3 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(24px, 22px, 0) scale(0.95);
+  }
+}
+
+@keyframes ef-float-slow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes ef-float-delayed {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes ef-grid-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(48px, 48px, 0);
+  }
+}
+
+@keyframes ef-cta-glow {
+  0%, 100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes ef-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes ef-pulse-ring {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.02);
+  }
+}
+
+.ef-orb-1 {
+  animation: ef-orb-drift-1 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+.ef-orb-2 {
+  animation: ef-orb-drift-2 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.ef-orb-3 {
+  animation: ef-orb-drift-3 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+.ef-float {
+  animation: ef-float-slow 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.ef-float-delayed {
+  animation: ef-float-delayed 7.5s ease-in-out 1.4s infinite;
+  will-change: transform;
+}
+
+.ef-float-alt {
+  animation: ef-float-slow 8.2s ease-in-out 2.6s infinite;
+  will-change: transform;
+}
+
+.ef-grid-pan {
+  animation: ef-grid-drift 28s linear infinite;
+  will-change: transform;
+}
+
+.ef-cta-aura {
+  animation: ef-cta-glow 3.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.ef-skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: rgba(165, 169, 197, 0.08);
+}
+
+.ef-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(196, 181, 253, 0.09) 50%,
+    transparent 100%
+  );
+  animation: ef-shimmer 1.7s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Respect user system preference or in-app reduced motion setting */
+@media (prefers-reduced-motion: reduce) {
+  .ef-orb-1,
+  .ef-orb-2,
+  .ef-orb-3,
+  .ef-float,
+  .ef-float-delayed,
+  .ef-float-alt,
+  .ef-grid-pan,
+  .ef-cta-aura,
+  .ef-skeleton::after {
+    animation: none !important;
+  }
+}
+
+.reduced-motion .ef-orb-1,
+.reduced-motion .ef-orb-2,
+.reduced-motion .ef-orb-3,
+.reduced-motion .ef-float,
+.reduced-motion .ef-float-delayed,
+.reduced-motion .ef-float-alt,
+.reduced-motion .ef-grid-pan,
+.reduced-motion .ef-cta-aura,
+.reduced-motion .ef-skeleton::after {
+  animation: none !important;
+}
